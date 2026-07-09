@@ -1,0 +1,131 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secuencia de Yoga</title>
+  <style>
+    :root{--ink:#20322d;--sage:#6d8f7b;--sage2:#9cb5a4;--cream:#f5efe5;--paper:#fffdf9;--peach:#d99a79}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink);background:radial-gradient(circle at 10% 8%,#efd5c4 0,transparent 28%),radial-gradient(circle at 90% 88%,#d6e3d7 0,transparent 30%),var(--cream)}
+    button{font:inherit}.shell{width:min(1180px,95vw);margin:auto;padding:24px 0 44px}header{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.eyebrow{margin:0;color:#587260;text-transform:uppercase;letter-spacing:.15em;font-size:.76rem;font-weight:800}h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2rem,4.5vw,4rem);margin:3px 0}.summary{background:#ffffffb8;border:1px solid white;border-radius:999px;padding:10px 16px;white-space:nowrap}
+    .layout{display:grid;grid-template-columns:minmax(300px,.9fr) minmax(360px,1.1fr);gap:18px}.card{background:var(--paper);border:1px solid #ebe3d8;border-radius:25px;box-shadow:0 18px 48px #59442f17;overflow:hidden}.visual{display:grid;place-items:center;min-height:640px;background:#e9f3f6;padding:18px}.visual img{display:block;max-width:100%;max-height:610px;border-radius:16px;box-shadow:0 12px 30px #18333a2b}.player{padding:clamp(22px,4vw,42px);display:flex;flex-direction:column;min-height:640px}.step{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#63806d;font-weight:800}.time{font-variant-numeric:tabular-nums;font-weight:800;font-size:clamp(4.6rem,10vw,7.5rem);letter-spacing:-.07em;line-height:1;margin:24px 0 10px}.player h2{font:500 clamp(2rem,4vw,3.4rem)/1.05 Georgia,serif;margin:0 0 12px}.spanish{font-size:1.08rem;color:#789083;margin:0 0 14px;font-weight:750}.description{font-size:1.05rem;line-height:1.55;color:#58655f;min-height:120px;margin:0}.progress{height:10px;background:#eae5dc;border-radius:99px;overflow:hidden;margin:24px 0 17px}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--sage),var(--peach));transition:width .25s linear}.controls{display:flex;flex-wrap:wrap;gap:9px}.btn{border:0;border-radius:999px;padding:12px 17px;background:#eee8de;color:var(--ink);font-weight:750;cursor:pointer}.btn.primary{background:#587461;color:white;min-width:145px}.btn:hover{filter:brightness(.97);transform:translateY(-1px)}.options{display:flex;gap:14px;flex-wrap:wrap;margin-top:17px;color:#62716a;font-size:.9rem}.options label{display:flex;align-items:center;gap:6px;cursor:pointer}.list-card{margin-top:18px;padding:18px}.list-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.list-head h3{font:500 1.6rem Georgia,serif;margin:0}.sequence{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:9px;max-height:315px;overflow:auto}.pose{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:center;text-align:left;border:1px solid #e8e1d7;border-radius:14px;background:#fff;padding:8px;cursor:pointer;color:var(--ink)}.pose.active{background:#eef4ee;border-color:#799781}.pose.done{opacity:.58}.pose img{width:48px;height:62px;object-fit:cover;border-radius:8px}.pose strong,.pose small{display:block}.pose strong{font-size:.87rem}.pose small{margin-top:3px;color:#738078}.finish{display:none;text-align:center;padding:30px 10px}.finish.show{display:block}.finish .lotus{font-size:5rem}.finish h2{font-family:Georgia,serif;font-size:3rem;margin:10px}.safety{margin:14px 4px 0;color:#7a827e;font-size:.78rem;line-height:1.45}
+    @media(max-width:820px){header{align-items:start;flex-direction:column}.layout{grid-template-columns:1fr}.visual{min-height:auto}.visual img{max-height:520px}.player{min-height:auto}.spanish{font-size:1.08rem;color:#789083;margin:0 0 14px;font-weight:750}.description{min-height:auto}.sequence{max-height:380px}.time{margin-top:18px}}
+  
+
+/* FOTO LIMPIA SIN TEXTO IMPRESO - agregado por Codex */
+.visual {
+  overflow: hidden !important;
+}
+
+.visual img {
+  width: min(520px, 100%) !important;
+  height: clamp(260px, 34vw, 365px) !important;
+  object-fit: cover !important;
+  object-position: top center !important;
+}
+/* FIN FOTO LIMPIA SIN TEXTO IMPRESO */
+
+/* CENTRAR IMAGENES IA - agregado por Codex */
+.visual {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #e9f3f6 !important;
+}
+
+.visual img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 92% !important;
+  max-height: 92% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  margin: auto !important;
+}
+/* FIN CENTRAR IMAGENES IA */
+</style>
+</head>
+<body>
+<a href="Yoga_Avanzada_Original_30min.html" style="position:fixed;right:18px;top:66px;z-index:9999;background:#20322d;color:white;text-decoration:none;padding:12px 18px;border-radius:999px;font-family:Segoe UI,Arial,sans-serif;font-weight:800;box-shadow:0 8px 22px #0002">Original 30 min</a>
+<a href="Yoga_Avanzada_30min.html" style="position:fixed;right:18px;top:18px;z-index:9999;background:#5e8069;color:white;text-decoration:none;padding:12px 18px;border-radius:999px;font-family:Segoe UI,Arial,sans-serif;font-weight:800;box-shadow:0 8px 22px #0002">Avanzada 30 min</a>
+<div class="shell">
+  <header><div><p class="eyebrow">35 posturas Â· prÃ¡ctica guiada</p><h1>Mi secuencia de yoga</h1></div><div class="summary" id="summary"></div></header>
+  <main class="layout">
+    <section class="card visual"><img id="poseImage" alt="Postura de yoga"></section>
+    <section class="card player">
+      <div id="practicePanel">
+        <div class="step" id="step"></div><div class="time" id="time"></div><h2 id="name"></h2><p class="spanish" id="spanish"></p><p class="description" id="description"></p>
+        <div class="progress"><div class="bar" id="bar"></div></div>
+        <div class="controls"><button class="btn" id="prev">â† Anterior</button><button class="btn primary" id="play">Empezar</button><button class="btn" id="next">Siguiente â†’</button><button class="btn" id="reset">Reiniciar</button></div>
+        <div class="options"><label><input type="checkbox" id="voice" checked> Voz suave</label><label><input type="checkbox" id="auto" checked> Avance automÃ¡tico</label></div>
+      </div>
+      <div class="finish" id="finish"><div class="lotus">ðŸª·</div><h2>PrÃ¡ctica completa</h2><p>RespirÃ¡ profundo. Muy bien hecho.</p><button class="btn primary" id="again">Comenzar de nuevo</button></div>
+      <p class="safety">EscuchÃ¡ tu cuerpo: detenete ante dolor, mareo o dificultad para respirar. Las inversiones y puentes requieren especial cuidado.</p>
+    </section>
+  </main>
+  <section class="card list-card"><div class="list-head"><h3>Secuencia completa</h3><span>ElegÃ­ cualquier postura para comenzar ahÃ­</span></div><div class="sequence" id="sequence"></div></section>
+</div>
+<script>
+const poses=[
+ {f:"imagenes_ia_realistas/IA_yoga_realista_01.jpg",n:"Sukhasana",es:"Sentado de piernas cruzadas",s:53,d:"Sentate sobre la colchoneta con las piernas cruzadas. ApoyÃ¡ bien los isquiones, alargÃ¡ suavemente la columna y dejÃ¡ caer los hombros lejos de las orejas. DescansÃ¡ las manos sobre las rodillas, cerrÃ¡ los ojos si te resulta cÃ³modo e inhalÃ¡ y exhalÃ¡ lentamente por la nariz."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_02.jpg",n:"Sukhasana Namaste",es:"Piernas cruzadas Namaste",s:58,d:"MantenÃ© las piernas cruzadas y la espalda erguida, sin endurecerla. JuntÃ¡ las palmas frente al pecho y sostenÃ© los antebrazos paralelos al suelo. Al inhalar sentÃ­ que el pecho se expande; al exhalar aflojÃ¡ la cara, los hombros y el abdomen.",g:["MantenÃ© las piernas cruzadas y la espalda erguida, sin endurecerla.","JuntÃ¡ las palmas frente al pecho y sostenÃ© los antebrazos paralelos al suelo.","Al inhalar sentÃ­ que el pecho se expande.","Al exhalar aflojÃ¡ la cara, los hombros y el abdomen."]},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_03.jpg",n:"Vajrasana Pranayama",es:"Respiraciones abdominales",s:118,d:"Sentate sobre los talones con el torso levemente inclinado y las manos sobre las rodillas. LlevÃ¡ el aire hacia el abdomen: inhalÃ¡ contando hasta 6, sostenÃ© sin tensiÃ³n hasta 5 y exhalÃ¡ lentamente hasta 7. RepetÃ­ a tu propio ritmo; si aparece mareo, volvÃ© a respirar normalmente."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_04.jpg",n:"Vajrasana Pranayama",es:"Respiraciones glÃºteos",s:118,d:"Desde las rodillas, elevÃ¡ un poco los glÃºteos sobre los talones y redondeÃ¡ suavemente la espalda. ApoyÃ¡ las manos en las rodillas y soltÃ¡ la cabeza, sin comprimir el cuello. HacÃ© respiraciones largas: inhalÃ¡ por la nariz y exhalÃ¡ de manera lenta y completa."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_05.jpg",n:"Ardha Matsyendrasana",es:"TorsiÃ³n lotus izquierda",s:88,d:"Sentate con piernas cruzadas o en medio lotus. CrecÃ© desde la coronilla y girÃ¡ el pecho hacia la izquierda, comenzando el movimiento desde la cintura. UsÃ¡ las manos solo como apoyo, sin tironear. Con cada inhalaciÃ³n alargÃ¡ la espalda y con cada exhalaciÃ³n profundizÃ¡ apenas la torsiÃ³n."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_06.jpg",n:"Ardha Matsyendrasana",es:"TorsiÃ³n lotus derecha",s:88,d:"Sentate con piernas cruzadas o en medio lotus. CrecÃ© desde la coronilla y girÃ¡ el pecho hacia la derecha, comenzando el movimiento desde la cintura. UsÃ¡ las manos solo como apoyo, sin tironear. Con cada inhalaciÃ³n alargÃ¡ la espalda y con cada exhalaciÃ³n profundizÃ¡ apenas la torsiÃ³n."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_07.jpg",n:"Ardha Kapotasana",es:"Estiramiento profundo derecho",s:88,d:"ApoyÃ¡ el talÃ³n izquierdo en el suelo y doblÃ¡ la rodilla izquierda. CruzÃ¡ el pie derecho sobre esa pierna, apoyÃ¡ las manos detrÃ¡s del cuerpo y abrÃ­ el pecho. AcercÃ¡ con suavidad la rodilla derecha hacia vos hasta sentir el estiramiento en el glÃºteo, nunca dolor en la rodilla."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_08.jpg",n:"Ardha Kapotasana",es:"Estiramiento profundo izquierdo",s:88,d:"ApoyÃ¡ el talÃ³n derecho en el suelo y doblÃ¡ la rodilla derecha. CruzÃ¡ el pie izquierdo sobre esa pierna, apoyÃ¡ las manos detrÃ¡s del cuerpo y abrÃ­ el pecho. AcercÃ¡ con suavidad la rodilla izquierda hacia vos hasta sentir el estiramiento en el glÃºteo, nunca dolor en la rodilla."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_09.jpg",n:"Agnistambhasana",es:"Estiramiento profundo + derecho",s:88,d:"Sentate con la espalda larga y colocÃ¡ el pie derecho sobre la rodilla izquierda. RodeÃ¡ la pierna y sujetÃ¡ el pie izquierdo con ambas manos, sin encorvarte. AcercÃ¡ el torso solo hasta donde la respiraciÃ³n siga siendo tranquila; mantenÃ© ambos hombros relajados."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_10.jpg",n:"Agnistambhasana",es:"Estiramiento profundo + izquierdo",s:88,d:"Sentate con la espalda larga y colocÃ¡ el pie izquierdo sobre la rodilla derecha. RodeÃ¡ la pierna y sujetÃ¡ el pie derecho con ambas manos, sin encorvarte. AcercÃ¡ el torso solo hasta donde la respiraciÃ³n siga siendo tranquila; mantenÃ© ambos hombros relajados."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_11.jpg",n:"Marichyasana",es:"GlÃºteos profundos izquierdo",s:88,d:"ExtendÃ© la pierna derecha y cruzÃ¡ el pie izquierdo sobre el muslo. ApoyÃ¡ la mano derecha en el suelo y la izquierda sobre la rodilla doblada. GirÃ¡ el pecho hacia esa rodilla manteniendo la columna larga. Respirando hondo y evitando empujar la articulaciÃ³n."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_12.jpg",n:"Marichyasana",es:"GlÃºteos profundos derecho",s:88,d:"ExtendÃ© la pierna izquierda y cruzÃ¡ el pie derecho sobre el muslo. ApoyÃ¡ la mano izquierda en el suelo y la derecha sobre la rodilla doblada. GirÃ¡ el pecho hacia esa rodilla manteniendo la columna larga. Respirando hondo y evitando empujar la articulaciÃ³n."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_13.jpg",n:"Adho Mukha Svanasana",es:"Perro cabeza abajo",s:118,d:"ComenzÃ¡ en cuatro apoyos, con manos firmes y dedos separados. ElevÃ¡ la cadera hacia arriba y atrÃ¡s; podÃ©s mantener las rodillas flexionadas para alargar la espalda. AlternÃ¡ el apoyo de los talones como si caminaras. EmpujÃ¡ el suelo, relajÃ¡ el cuello y respirando con calma."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_14.jpg",n:"Parivrtta Adho Mukha Svanasana",es:"Perro cabeza abajo torsiÃ³n izquierda",s:43,d:"Desde perro boca abajo, afirmÃ¡ bien la mano izquierda y llevÃ¡ la mano derecha hacia el talÃ³n o tobillo izquierdo. GirÃ¡ suavemente el pecho por debajo del brazo, sin perder estabilidad en las piernas. MantenÃ© el cuello libre y hacÃ© varias respiraciones tranquilas."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_15.jpg",n:"Parivrtta Adho Mukha Svanasana",es:"Perro cabeza abajo torsiÃ³n derecha",s:43,d:"Desde perro boca abajo, afirmÃ¡ bien la mano derecha y llevÃ¡ la mano izquierda hacia el talÃ³n o tobillo derecho. GirÃ¡ suavemente el pecho por debajo del brazo, sin perder estabilidad en las piernas. MantenÃ© el cuello libre y hacÃ© varias respiraciones tranquilas."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_16.jpg",n:"Vrksasana",es:"Ãrbol derecho",s:58,d:"Parate con el peso sobre la pierna derecha y fijÃ¡ la mirada en un punto estable. ApoyÃ¡ el pie izquierdo en el tobillo, la pantorrilla o el muslo, pero nunca directamente sobre la rodilla. JuntÃ¡ las manos frente al pecho, crecÃ© hacia arriba y respirando sin apuro."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_17.jpg",n:"Vrksasana",es:"Ãrbol izquierdo",s:58,d:"Parate con el peso sobre la pierna izquierda y fijÃ¡ la mirada en un punto estable. ApoyÃ¡ el pie derecho en el tobillo, la pantorrilla o el muslo, pero nunca directamente sobre la rodilla. JuntÃ¡ las manos frente al pecho, crecÃ© hacia arriba y respirando sin apuro."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_18.jpg",n:"Garudasana",es:"Ãguila derecho",s:58,d:"FlexionÃ¡ ligeramente las rodillas y cruzÃ¡ la pierna derecha sobre la izquierda. CruzÃ¡ tambiÃ©n los brazos, intentando unir las palmas sin forzar hombros ni muÃ±ecas. SentÃ¡ la cadera hacia atrÃ¡s, mantenÃ© la mirada fija y el abdomen activo para sostener el equilibrio."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_19.jpg",n:"Garudasana",es:"Ãguila izquierdo",s:58,d:"FlexionÃ¡ ligeramente las rodillas y cruzÃ¡ la pierna izquierda sobre la derecha. CruzÃ¡ tambiÃ©n los brazos, intentando unir las palmas sin forzar hombros ni muÃ±ecas. SentÃ¡ la cadera hacia atrÃ¡s, mantenÃ© la mirada fija y el abdomen activo para sostener el equilibrio."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_20.jpg",n:"Balasana",es:"NiÃ±o brazos al cielo",s:88,d:"Arrodillate y sentate sobre los talones. InclinÃ¡ el torso hacia adelante hasta apoyar la frente, colocando un almohadÃ³n si no llega cÃ³modamente. LlevÃ¡ los brazos hacia arriba o entrelazÃ¡ las manos detrÃ¡s de la espalda. AflojÃ¡ el cuello y expandÃ­ la espalda con cada inhalaciÃ³n."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_21.jpg",n:"Baddha Konasana",es:"Apertura",s:88,d:"PartÃ­ sentado con las piernas cruzadas y apoyÃ¡ las palmas delante del cuerpo. TrasladÃ¡ el peso hacia las manos, elevÃ¡ las rodillas y deslizÃ¡ la pelvis hacia adelante lentamente. AbrÃ­ el pecho sin colapsar la zona lumbar. AvanzÃ¡ solo hasta sentir una apertura cÃ³moda en caderas y abdomen."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_22.jpg",n:"Uttanasana",es:"Pausa inversiÃ³n 1",s:118,d:"De pie, separÃ¡ los pies al ancho de las caderas y flexionÃ¡ el torso desde la pelvis. DejÃ¡ la cabeza y el cuello completamente sueltos y sujetÃ¡ los codos. Balanceate muy suavemente de un lado al otro. FlexionÃ¡ las rodillas si tiran demasiado los mÃºsculos posteriores."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_23.jpg",n:"Padahastasana",es:"Pausa inversiÃ³n 2",s:58,d:"MantenÃ© la flexiÃ³n hacia adelante con las piernas estables y la cabeza relajada. PasÃ¡ los brazos detrÃ¡s de las piernas o apoyÃ¡ las manos donde lleguen sin esfuerzo. AcercÃ¡ el abdomen a los muslos antes que la frente a las rodillas. Para salir, subÃ­ lentamente con las rodillas flexionadas."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_24.jpg",n:"Karnapidasana",es:"Candela rodillas cabeza",s:58,d:"Acostate boca arriba y elevÃ¡ las piernas y la pelvis, sosteniendo la espalda con ambas manos. LlevÃ¡ las rodillas hacia la frente sin girar la cabeza. El peso debe quedar en hombros y brazos, no en el cuello. Si sentÃ­s presiÃ³n cervical, bajÃ¡ inmediatamente y descansÃ¡."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_25.jpg",n:"Karnapidasana",es:"Candela rodillas orejas",s:57,d:"Desde la candela, flexionÃ¡ las rodillas y acercalas con cuidado a ambos lados de las orejas. SostenÃ© firmemente la espalda con las manos y mantenÃ© el cuello inmÃ³vil. Respirando suave, sin comprimir la garganta. Para salir, desenrollÃ¡ la columna lentamente sobre la colchoneta."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_26.jpg",n:"Halasana",es:"Candela trasera",s:116,d:"Desde la posiciÃ³n invertida, llevÃ¡ las piernas estiradas detrÃ¡s de la cabeza. Los pies pueden quedar en el aire o apoyarse en un bloque; no es necesario llegar al suelo. SostenÃ© la espalda, mantenÃ© la garganta relajada y evitÃ¡ mover la cabeza. SalÃ­ vÃ©rtebra por vÃ©rtebra."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_27.jpg",n:"Sarvangasana",es:"Candela piernas rectas",s:117,d:"Acostate, elevÃ¡ la pelvis y sostenÃ© la zona media de la espalda con las manos. EnderezÃ¡ las piernas hacia el cielo, manteniendo los pies activos y los codos cerca. El peso queda sobre hombros y brazos, nunca sobre el cuello. BajÃ¡ lentamente si perdÃ©s estabilidad."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_28.jpg",n:"Ustrasana",es:"Pre-puente",s:88,d:"Arrodillate con los pies detrÃ¡s y colocÃ¡ un almohadÃ³n firme bajo la espalda si lo necesitÃ¡s. AbrÃ­ el pecho e inclinate hacia atrÃ¡s, sujetando los talones solo si llegÃ¡s sin comprimir la cintura. MantenÃ© los glÃºteos activos y la nuca larga. No fuerces cuello ni zona lumbar."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_29.jpg",n:"Chakrasana",es:"Puente",s:118,d:"Acostate boca arriba, flexionÃ¡ las rodillas y acercÃ¡ los pies a los glÃºteos. ApoyÃ¡ las manos cerca de las orejas, con los dedos hacia los hombros. EmpujÃ¡ con pies y manos para elevar la pelvis y el pecho. Es una postura avanzada: practicÃ¡ con supervisiÃ³n si no tenÃ©s experiencia."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_30.jpg",n:"Sirsasana",es:"Pino principiante",s:178,d:"PracticÃ¡ junto a una pared y sobre una superficie estable. Desde cuatro apoyos, entrelazÃ¡ las manos, apoyÃ¡ antebrazos y coronilla formando una base firme. ElevÃ¡ primero las rodillas y acercÃ¡ los pies sin saltar. Quedate en esa etapa hasta sentir control; el cuello no debe cargar todo el peso."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_31.jpg",n:"Sirsasana",es:"Pino avanzado",s:178,d:"Esta variante requiere fuerza, equilibrio y experiencia previa. Desde una base estable de antebrazos y cabeza, acercÃ¡ los pies, activÃ¡ el abdomen y elevÃ¡ las piernas de manera controlada. No patees para subir. PracticÃ¡ contra una pared y con supervisiÃ³n; bajÃ¡ enseguida ante presiÃ³n cervical o mareo."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_32.jpg",n:"Ananda Balasana",es:"NiÃ±o feliz",s:118,d:"Acostate boca arriba y acercÃ¡ las rodillas hacia las axilas. SujetÃ¡ la parte externa de los pies, tobillos o piernas, manteniendo los brazos por dentro de las rodillas. ConservÃ¡ la espalda apoyada y aflojÃ¡ la ingle. PodÃ©s balancearte muy suavemente para masajear la zona lumbar."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_33.jpg",n:"Supta Matsyendrasana",es:"RelajaciÃ³n derecha",s:88,d:"Acostate boca arriba, juntÃ¡ las rodillas y dejalas caer hacia el lado derecho. AbrÃ­ los brazos en cruz y girÃ¡ la cabeza hacia la izquierda solo si el cuello estÃ¡ cÃ³modo. MantenÃ© ambos hombros pesados sobre el suelo y usÃ¡ un almohadÃ³n bajo las rodillas si quedan suspendidas."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_34.jpg",n:"Supta Matsyendrasana",es:"RelajaciÃ³n izquierda",s:86,d:"Acostate boca arriba, juntÃ¡ las rodillas y dejalas caer hacia el lado izquierdo. AbrÃ­ los brazos en cruz y girÃ¡ la cabeza hacia la derecha solo si el cuello estÃ¡ cÃ³modo. MantenÃ© ambos hombros pesados sobre el suelo y usÃ¡ un almohadÃ³n bajo las rodillas si quedan suspendidas."},
+ {f:"imagenes_ia_realistas/IA_yoga_realista_35.jpg",n:"Savasana",es:"RelajaciÃ³n",s:238,d:"Acostate boca arriba, separÃ¡ las piernas y dejÃ¡ que los pies caigan hacia los costados. ApoyÃ¡ los brazos lejos del cuerpo con las palmas hacia arriba. CerrÃ¡ los ojos, soltÃ¡ la mandÃ­bula y recorrÃ© mentalmente el cuerpo aflojando cada zona. DejÃ¡ que la respiraciÃ³n vuelva a su ritmo natural antes de incorporarte lentamente de costado."}
+];
+let current=0,remaining=poses[0].s,running=false,timer=null,completed=new Set();
+const $=id=>document.getElementById(id),fmt=s=>`${String(Math.floor(s/60)).padStart(2,"0")}:${String(Math.max(0,s%60)).padStart(2,"0")}`;
+function fixText(t){let s=String(t||"");const r=[["\u00c3\u00a1","\u00e1"],["\u00c3\u00a9","\u00e9"],["\u00c3\u00ad","\u00ed"],["\u00c3\u00b3","\u00f3"],["\u00c3\u00ba","\u00fa"],["\u00c3\u00b1","\u00f1"],["\u00c3\u2018","\u00d1"],["\u00c2\u00bf","\u00bf"],["\u00c2\u00a1","\u00a1"],["\u00c3\u0081","\u00c1"],["\u00c3\u0089","\u00c9"],["\u00c3\u008d","\u00cd"],["\u00c3\u0093","\u00d3"],["\u00c3\u009a","\u00da"]];for(const [a,b] of r)s=s.split(a).join(b);return s}
+function totalSeconds(){return poses.reduce((a,p)=>a+p.s,0)}
+function render(){const p=poses[current];$("poseImage").src=p.f;$("poseImage").alt=p.n;$("step").textContent=`Postura ${current+1} de ${poses.length}`;$("time").textContent=fmt(remaining);$("name").textContent=fixText(p.n);if($("spanish"))$("spanish").textContent=fixText(p.es||"");$("description").textContent=fixText(p.d);$("bar").style.width=`${100*(1-remaining/p.s)}%`;$("play").textContent=running?"Pausar":remaining<p.s?"Continuar":"Empezar";$("summary").textContent=`DuraciÃ³n total: ${fmt(totalSeconds())}`;$("sequence").innerHTML=poses.map((x,i)=>`<button class="pose ${i===current?"active":""} ${completed.has(i)?"done":""}" data-i="${i}"><img src="${x.f}" alt=""><span><strong>${i+1}. ${x.n}</strong><small>${fmt(x.s)}</small></span></button>`).join("");document.querySelectorAll(".pose").forEach(b=>b.onclick=()=>go(Number(b.dataset.i)));}
+function speak(text,cancel=true){if(!$("voice").checked||!window.speechSynthesis)return;if(cancel)speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(fixText(text));u.lang="es-AR";u.rate=.78;u.pitch=.92;u.volume=.85;speechSynthesis.speak(u)}
+function guide(){const p=poses[current],parts=p.g||[p.d];parts.forEach((text,i)=>{const delay=i*Math.max(9000,Math.floor((p.s*1000)/Math.max(parts.length,1)));setTimeout(()=>{if(running&&poses[current]===p)speak(text,i===0)},delay)})}
+function bell(){try{const c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();o.frequency.value=660;g.gain.setValueAtTime(.15,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+1.2);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+1.2)}catch(e){}}
+function stop(){running=false;clearInterval(timer);timer=null;speechSynthesis&&speechSynthesis.cancel()}
+function go(i,announce=true){stop();current=(i+poses.length)%poses.length;remaining=poses[current].s;$("finish").classList.remove("show");$("practicePanel").style.display="block";render();if(announce)speak(poses[current].n)}
+function play(){if(running){stop();render();return}running=true;speak((poses[current].n||"")+". "+(poses[current].d||""));setTimeout(guide,2600);timer=setInterval(tick,1000);render()}
+function tick(){remaining--;if(remaining<=0){remaining=0;completed.add(current);stop();bell();if(current===poses.length-1){$("practicePanel").style.display="none";$("finish").classList.add("show");speak("PrÃ¡ctica completa. Muy bien hecho.");render();return}if($("auto").checked){setTimeout(()=>{go(current+1,false);play()},700)}}render()}
+$("play").onclick=play;$("prev").onclick=()=>go(current-1);$("next").onclick=()=>go(current+1);$("reset").onclick=()=>go(current,false);$("again").onclick=()=>{completed.clear();go(0)};render();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

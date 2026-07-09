@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yoga App</title>
+  <style>
+    :root{
+      --ink:#20322d;
+      --sage:#5e8069;
+      --cream:#f5efe5;
+      --paper:#fffdf9;
+      --soft:#e9f3f6;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:"Segoe UI",system-ui,sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(circle at 10% 8%,#efd5c4 0,transparent 28%),
+        radial-gradient(circle at 90% 88%,#d6e3d7 0,transparent 30%),
+        var(--cream);
+      display:grid;
+      place-items:center;
+      padding:28px;
+    }
+    .card{
+      width:min(900px,96vw);
+      background:rgba(255,253,249,.9);
+      border:1px solid white;
+      border-radius:30px;
+      box-shadow:0 18px 48px #59442f22;
+      padding:clamp(26px,5vw,54px);
+      text-align:center;
+    }
+    .eyebrow{
+      margin:0 0 8px;
+      color:#587260;
+      text-transform:uppercase;
+      letter-spacing:.16em;
+      font-size:.8rem;
+      font-weight:800;
+    }
+    h1{
+      font-family:Georgia,serif;
+      font-weight:500;
+      font-size:clamp(2.4rem,6vw,4.8rem);
+      margin:0 0 12px;
+    }
+    p{
+      margin:0 auto 26px;
+      max-width:620px;
+      font-size:1.08rem;
+      line-height:1.6;
+      color:#58655f;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+      margin-top:28px;
+    }
+    a{
+      text-decoration:none;
+      color:var(--ink);
+      background:#fff;
+      border:1px solid #ebe3d8;
+      border-radius:22px;
+      padding:22px 18px;
+      box-shadow:0 10px 26px #59442f12;
+      transition:.18s ease;
+    }
+    a:hover{
+      transform:translateY(-2px);
+      box-shadow:0 16px 34px #59442f22;
+    }
+    strong{
+      display:block;
+      font-size:1.22rem;
+      margin-bottom:7px;
+    }
+    span{
+      display:block;
+      color:#66766f;
+      line-height:1.4;
+    }
+    .primary{
+      background:var(--sage);
+      color:white;
+    }
+    .primary span{color:#eef6ef}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Práctica guiada</p>
+    <h1>Yoga App</h1>
+    <p>Elegí una sección para practicar. Las posturas muestran el nombre en sánscrito, explicación en español y voz suave.</p>
+    <div class="grid">
+      <a class="primary" href="Yoga_Secuencia.html">
+        <strong>Secuencia base</strong>
+        <span>Práctica completa con posturas guiadas.</span>
+      </a>
+      <a href="Yoga_Avanzada_30min.html">
+        <strong>Avanzada 30 min</strong>
+        <span>Sección avanzada con explicación.</span>
+      </a>
+      <a href="Yoga_Avanzada_Original_30min.html">
+        <strong>Sánscrito 30 min</strong>
+        <span>Posturas avanzadas con nombres originales.</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
